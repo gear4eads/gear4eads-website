@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="./Gear4eads logo.png">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Our Products</h1>
+    </div>
+
+    <!-- Content Section -->
+    <div class="content">
+        <h2>What We Offer</h2>
+        <p>
+            At Gear4eads, we specialize in innovative solutions to tackle space-related challenges. 
+            Our products are designed to make a difference, one gear at a time. Explore our journey and see how we aim to change the world!
+        </p>
+        <a href="../index.html" class="back-home">Go Back to Home</a>
+    </div>
+
+    <div class="products-display">
+        <p>Products from previous Innoventure:</p>
+   
+
+    <!-- Video Section -->
+    <div class="video-container">
+        <video controls autoplay>
+            <source src="./INNOVENTURE 25 - 26 round one.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    <div class="video-description">
+        <p>
+            This video showcases our participation in the Innoventure competition, where we presented our innovative ideas and solutions. 
+            Watch to learn more about our mission, teamwork, and the exciting journey of Gear4eads!
+        </p>
+    </div>
+    <div class="current-product-display">
+        <p>Current project:</p>
+    </div> 
+    <div class="video-plant">
+                <video controls autoplay>
+            <source src="#" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    <p>This video is are showcase in participation for the Innoventure competition once again, Where we show are idea to make capsule for plants to grow with limited water in space, and we plan to also show teamwork, and are mission to make a change in the world!</p>
+    <div class="current-product-display">
+        <p>Current video:</p>
+    </div> 
+<div class="video-product">
+        <video controls autoplay>
+            <source src="#" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    <div class="video-description-part">
+        <p>
+            This video is the Gear4eads Innoventure video for partitpation of the Innoventure competition were we showcase are product and take part in changing the world.
+        </p>
+    </div>
+</div>
+    <script>
+        // Scroll Animation for Fade-In Effect
+        const fadeInElements = document.querySelectorAll('.fade-in');
+
+        window.addEventListener('scroll', () => {
+            fadeInElements.forEach(element => {
+                const rect = element.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
